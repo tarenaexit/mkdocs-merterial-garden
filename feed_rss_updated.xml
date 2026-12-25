@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Thu, 24 Dec 2026 23:21:19 -0000</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 23:21:19 -0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 23:19:42 -0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:19:42 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -1601,7 +1601,7 @@ SCREEGO_TLS_KEY_FILE=/root/screego-demo/server.key
 &lt;h3 id=&#34;references&#34;&gt;References&lt;a class=&#34;headerlink&#34; href=&#34;#references&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;code&gt;[1]``&lt;/code&gt;
 &lt;em&gt;&lt;strong&gt;screego: https://github.com/screego/server&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;[2]&lt;/code&gt;_&lt;em&gt;官方文档&lt;/em&gt;__:_ &lt;em&gt;https://screego.net/#/&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;[2]&lt;/code&gt;&lt;em&gt;&lt;em&gt;官方文档&lt;/em&gt;__:&lt;/em&gt; &lt;em&gt;https://screego.net/#/&lt;/em&gt;&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;原文始发于微信公众号（阿拉平平）：&lt;a href=&#34;http://mp.weixin.qq.com/s/kTAnZaS0omDJuNNoMclmpg&#34;&gt;screego 安装配置教程：一款简单易用的屏幕共享工具&lt;/a&gt;&lt;/p&gt;
 &lt;/blockquote&gt;</description>
